@@ -1,8 +1,29 @@
 # Gratos
 
-Descarga la app Gratos para Android: https://gratos.web.app/descargar
+Download Gratos for Android: https://gratos.web.app/descargar
 
-## Actualizaciones
+## Updates
+
+### Dec 29, 2026, 6:49 PM
+- PIN box moved to the top of the screen so the keyboard doesn't cover it
+- Driver location keeps updating while Waze or Google Maps is open or the screen is off (new app version needed)
+- During the trip the map shows the route from the driver to the destination
+- Arrival times now use live traffic (close to Waze) instead of a rough guess
+- Driver location keeps updating on phones where it used to stop, so riders see the taxi move
+- Rider trip screen: smaller panel so the map shows; tap the bar on top of the panel to shrink it and see the driver coming
+- Riders see a taxi icon with minutes on the map and "Arrives in about X min" while the driver comes, and minutes to the destination during the trip
+- Trips completed far from the destination are now flagged in admin (Rides shows how far the driver was)
+- Sign-up: fixes emails typed without the @ (like name64gmail.com) and shows clear error messages instead of codes
+- Old rides close on their own: a request nobody takes in 15 minutes, or an accepted trip that never starts within 2 hours, is cancelled with no charge
+- Riders see where from and where to at the top of the map during the trip; the app now shows a banner when a new update is ready (tap to update)
+- Trip details: drivers see the pickup and destination addresses with Navigate (Google Maps) and Waze buttons; riders see from and to at the top of the trip screen
+- Driver accept: trip screen opens right away, with a clear message if the ride was already taken
+- Phone vibrates when a driver accepts your ride and when the driver arrives
+- Nearby drivers: riders now see car and moto icons for online drivers on the map
+- Automatic demand pricing: fares rise a little when many riders are waiting and few drivers are online
+- Holiday pricing: higher fares on special days (Dec 24, 25, 31, Jan 1)
+- Forgot password: reset your password by email from the sign-in screen
+- Peak times: fares are a little higher during busy hours (still cheaper than Uber)
 
 ### 22 dic 2026, 1:57 a. m.
 - Actualización
