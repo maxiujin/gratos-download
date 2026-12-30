@@ -4,6 +4,9 @@ Download Gratos for Android: https://gratos.web.app/descargar
 
 ## Updates
 
+### Dec 29, 2026, 9:11 PM
+- Driver location keeps updating in the background so the rider map and arrival time stay live
+
 ### Dec 29, 2026, 8:23 PM
 - Ride alerts with sound: drivers hear new requests, riders hear when the driver accepts and arrives, even with Gratos closed (new app version needed)
 - Long trips priced per kilometre: after 8 km a higher per-km rate applies, so airport trips aren't underpriced
