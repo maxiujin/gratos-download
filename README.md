@@ -4,6 +4,9 @@ Download Gratos for Android: https://gratos.web.app/descargar
 
 ## Updates
 
+### Dec 30, 2026, 1:35 AM
+- New ride alert for drivers: loud Gratos ding-ding-ding, long buzz and flashing screen; drivers can turn sound, vibration and flash on/off in the menu
+
 ### Dec 29, 2026, 9:11 PM
 - Driver location keeps updating in the background so the rider map and arrival time stay live
 
