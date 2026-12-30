@@ -4,6 +4,10 @@ Download Gratos for Android: https://gratos.web.app/descargar
 
 ## Updates
 
+### Dec 29, 2026, 8:23 PM
+- Ride alerts with sound: drivers hear new requests, riders hear when the driver accepts and arrives, even with Gratos closed (new app version needed)
+- Long trips priced per kilometre: after 8 km a higher per-km rate applies, so airport trips aren't underpriced
+
 ### Dec 29, 2026, 6:49 PM
 - PIN box moved to the top of the screen so the keyboard doesn't cover it
 - Driver location keeps updating while Waze or Google Maps is open or the screen is off (new app version needed)
